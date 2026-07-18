@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#d9a14a" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#d9a14a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#d9a14a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1410"/>
+      <stop offset="100%" stop-color="#160f0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <text x="600" y="255" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="42" fill="#e8c07f">The</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="128" letter-spacing="-2" fill="#ecdcc0">Archives</text>
+
+  <line x1="480" y1="410" x2="720" y2="410" stroke="#b9863f" stroke-width="1.5"/>
+
+  <text x="600" y="460" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" letter-spacing="2" fill="#c4ad8b">A PERSONAL READING CATALOG</text>
+</svg>
