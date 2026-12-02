@@ -472,5 +472,67 @@
       "Investing intentionally in individuals, not just outcomes",
       "Quiet strength — leading without needing the spotlight"
     ]
+  },
+  {
+    "id": "stoner",
+    "title": "Stoner",
+    "author": "John Williams",
+    "year": 1965,
+    "goodreads": 4.36,
+    "cover": "covers/stoner.jpg",
+    "tags": [
+      "Self-Development"
+    ],
+    "summary": "John Williams's quiet masterpiece follows William Stoner, the son of poor Missouri farmers who is sent to the state university to study agriculture and instead discovers his calling in English literature after a single lecture on a Shakespeare sonnet. He spends the rest of his life there as an unremarkable instructor who never rises far. The novel traces the ordinary arc of that life: a marriage to Edith that curdles into long, quiet cruelty; a bitter feud with a department colleague that costs him advancement; a late, tender, and doomed love affair with a young instructor, Katherine Driscoll; and a daughter, Grace, who drifts away under her mother's influence. Nothing in it is dramatic by conventional standards, which is the point. Williams's prose is spare and unsentimental, and the book asks what a life amounts to when it is measured not by success, recognition, or happiness but by the steadiness of one's devotion to work one loves. Largely overlooked when it appeared in 1965, it found its audience decades later and is now widely regarded as a lost American classic. It is a meditation on vocation, endurance, and integrity, and a reminder that a life can be quietly meaningful even when it looks like a failure from the outside.",
+    "concepts": [
+      "Vocation as the center of a life — Stoner's love of literature outlasts every other disappointment",
+      "Quiet endurance over conventional success, recognition, or happiness",
+      "Marriage and family, and the slow erosion of intimacy",
+      "Integrity under institutional pettiness — the cost of holding to principle in academic politics",
+      "Facing mortality with clear eyes and asking what a life actually amounts to"
+    ]
+  },
+  {
+    "id": "unbreakable",
+    "title": "Unbreakable",
+    "subtitle": "How I Turned My Depression and Anxiety into Motivation and You Can Too",
+    "author": "Jay Glazer with Sarah Tomlinson",
+    "year": 2022,
+    "goodreads": 4.06,
+    "cover": "covers/unbreakable.jpg",
+    "tags": [
+      "Memoir",
+      "Self-Development"
+    ],
+    "summary": "Part memoir, part motivational pep talk from the Fox Sports NFL insider and founder of MVP, with a foreword by Dwayne \"The Rock\" Johnson. Glazer is open about his own struggles with depression and anxiety, and the book is his attempt to hand readers the tools that have kept him moving: a refusal to hide the problem, a habit of turning pain into fuel, and a circle of people who will not let him quit. He treats the struggle as something to confront openly and use rather than conceal. Recurring principles include being the last one standing when you feel overmatched, and the loyalty of having other people's backs and being someone whose back they can count on. Glazer draws on his years around professional athletes and military veterans, and he speaks in the blunt, profane language of the locker room rather than the clinic. The tone is exhortation more than psychological analysis, which will land as motivating for some readers and as thin for others. It works best as a push to take mental health seriously and to build the community that makes resilience possible.",
+    "concepts": [
+      "Confront depression and anxiety openly and use them as fuel instead of hiding them",
+      "Be the last one standing — persistence when you feel outmatched",
+      "Loyalty and having each other's backs as protection against isolation",
+      "Mental health framed in the language of the locker room, not the clinic",
+      "Turning personal pain into purpose and service to others"
+    ]
+  },
+  {
+    "id": "ai-strategy",
+    "title": "AI Strategy for Business Leaders",
+    "subtitle": "Frameworks for Leading, Competing, and Building in the Age of Artificial Intelligence",
+    "author": "Sean M. Bair",
+    "year": 2026,
+    "goodreads": null,
+    "cover": "covers/ai-strategy.jpg",
+    "tags": [
+      "Business",
+      "Leadership"
+    ],
+    "summary": "A working manual on AI strategy from Sean Bair, who has spent 30 years in AI, built five companies, sold two, and now teaches strategy at BYU's Marriott School of Business. His argument is that most companies don't fail at AI because they picked the wrong model; they fail because they bolted AI onto a strategy that was never clear to begin with. The tools change every few months, but good strategy doesn't, so the book aims to help leaders tell durable advantage from expensive distraction. It is organized around three shapes, a triangle, a square, and a circle, standing for foundation, execution, and mastery: ground the strategy, build the systems, and grow into a leader who directs AI instead of chasing it. At its core is MURB, a four-part framework for strategy that holds up when the technology changes, backed by eight lessons drawn from real AI projects, including Zillow, Meta, and a few of Bair's own. The practical sections cover systems for competitive intelligence, customer feedback, and automation, a partnership approach that treats AI vendors as allies rather than contracts, and a personal AI system that remembers what you forget. Written for founders, executives, and students, it reads as a field guide and a candid founder's confession more than a survey of the field.",
+    "concepts": [
+      "Strategy first, tools second — AI bolted onto an unclear strategy is why most companies fail",
+      "MURB: a four-part framework for strategy that survives changes in the technology",
+      "Foundation, execution, mastery — the triangle, square, and circle that organize the book",
+      "Eight lessons from real AI projects, including Zillow, Meta, and the author's own",
+      "Buildable systems for competitive intelligence, customer feedback, and automation",
+      "Treating AI vendors as partners, and building a personal AI system to extend your own memory"
+    ]
   }
 ]
